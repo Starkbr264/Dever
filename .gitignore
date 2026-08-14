@@ -1,0 +1,21 @@
+# dependencies
+frontend/node_modules/
+backend/target/
+frontend/dist/
+
+# local tooling / generated files
+.tools/
+.vscode/
+.idea/
+
+# archives and large binaries
+*.zip
+*.tar
+*.gz
+*.jar
+*.war
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
